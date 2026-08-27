@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: FormFolio website
+    url: https://mikechuxiongchen.github.io/formfolio-site/
+    about: Read product, privacy, and support information.
+  - name: Privacy policy
+    url: https://mikechuxiongchen.github.io/formfolio-site/privacy.html
+    about: Review how FormFolio handles local application data.

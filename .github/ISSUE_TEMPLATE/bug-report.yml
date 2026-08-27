@@ -1,0 +1,74 @@
+name: Compatibility or bug report
+description: Report a FormFolio field, website, or workflow problem
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove all personal information before submitting. Never attach a resume or completed application.
+  - type: input
+    id: version
+    attributes:
+      label: FormFolio version
+      placeholder: 0.11.2
+    validations:
+      required: true
+  - type: input
+    id: chrome
+    attributes:
+      label: Chrome version
+      placeholder: 138.0.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Application system
+      options:
+        - Greenhouse
+        - Lever
+        - Ashby
+        - Rippling
+        - Workday
+        - SmartRecruiters
+        - iCIMS
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Sanitized field wording
+      description: Remove names, answers, company-only links, and identifiers.
+    validations:
+      required: true
+  - type: dropdown
+    id: field-type
+    attributes:
+      label: Field type
+      options:
+        - Text
+        - Text area
+        - Select
+        - Radio or Yes/No buttons
+        - Checkbox
+        - Combobox
+        - File
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed all personal and application data.
+          required: true
